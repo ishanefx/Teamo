@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Ti, Maciel ❤️</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="sorpresa.css">
+</head>
+<body>
+
+    <!-- Capas románticas de fondo: brillo, corazones, pétalos de amapola y estrellitas -->
+    <div class="bg-glow" aria-hidden="true"></div>
+    <div id="hearts-bg" class="hearts-bg" aria-hidden="true"></div>
+    <canvas id="stars-canvas" aria-hidden="true"></canvas>
+
+    <!-- ===================================================
+         1. BIENVENIDA + FOTOS FLOTANTES + BOTÓN DE CARTA
+         =================================================== -->
+    <header class="hero-section">
+        <!-- Fotos Polaroid decorativas a los costados (como en el video) -->
+        <div class="hero-polaroids" aria-hidden="true">
+            <figure class="side-polaroid p-left-1">
+                <img src="img/2d07ea8e-1b8a-4379-81c0-59103302c74d.png" alt="">
+            </figure>
+            <figure class="side-polaroid p-left-2">
+                <img src="img/c7ebf466-24ae-41c4-acc3-a506f5b60704.png" alt="">
+            </figure>
+            <figure class="side-polaroid p-right-1">
+                <img src="img/ce2c5d79-337c-4155-83a6-cf1d129353c6.png" alt="">
+            </figure>
+            <figure class="side-polaroid p-right-2">
+                <img src="img/f9a3093a-bff7-4565-85ac-365474643480.png" alt="">
+            </figure>
+        </div>
+        
+        <div class="hero-content">
+            <p class="eyebrow">• 7 DE DICIEMBRE • PRIMER ANIVERSARIO •</p>
+            <h1 class="hero-title">
+                Feliz Primer Año,
+                <span class="highlight-name">Maciel</span>
+            </h1>
+            <p class="hero-subtitle">
+                365 días a tu lado que se convirtieron en los mejores de mi vida.
+                Armé este espacio para que siempre tengas presentes algunos de nuestros recuerdos.
+            </p>
+
+            <div class="hero-actions">
+                <button id="open-letter-btn" class="primary-btn">
+                    💌 Leer mi carta
+                </button>
+                <a href="#recuerdos" class="secondary-btn">
+                    Ver nuestros recuerdos ↓
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===================================================
+         MODAL DE LA CARTA DE AMOR
+         =================================================== -->
+    <div id="letter-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="letter-title">
+        <div class="modal-backdrop" id="modal-backdrop"></div>
+        <div class="modal-card">
+            <button id="close-letter-x" class="modal-close-x" aria-label="Cerrar carta">✕</button>
+            <p class="modal-eyebrow">• CON TODO MI CORAZÓN •</p>
+            <h2 id="letter-title" class="modal-title">Para ti, Maciel ❤️</h2>
+
+            <div class="letter-body">
+                <p>Hola mi amor,</p>
+                <p>
+                    Todavía me cuesta creer que ya pasó un año desde que empezamos esto. Se siente como si hubiera sido ayer, pero al mismo tiempo hemos vivido tantas cosas juntos que ya no me imagino mis días sin ti.
+                </p>
+                <p>
+                    Gracias por cada salida, por cada viaje, por reírte conmigo de cualquier tontería y hasta por esos ratos tranquilos donde no hace falta hacer nada, solo estar juntos. Contigo todo se siente más bonito y más ligero.
+                </p>
+                <p>
+                    A veces no soy el mejor diciendo todo lo que siento, así que quise armarte esta página con nuestras fotos y videos favoritos. Quiero que cada vez que entres aquí te acuerdes de lo mucho que te quiero, de lo especial que eres para mí y de lo feliz que me hace tenerte en mi vida.
+                </p>
+                <p>
+                    ¡Feliz primer año, Maciel! Vamos por muchísimos viajes, risas y recuerdos más juntos.
+                </p>
+                <p class="letter-sign">Te amo muchísimo ❤️</p>
+            </div>
+
+            <button id="close-letter-btn" class="primary-btn small-btn">Cerrar carta</button>
+        </div>
+    </div>
+
+    <main class="main-wrapper">
+
+        <!-- ===================================================
+             2. GALERÍA POLAROID (TUS 6 FOTOS + DESCRIPCIONES)
+             =================================================== -->
+        <section id="recuerdos" class="section-block">
+            <div class="section-header">
+                <p class="eyebrow">• NUESTROS RECUERDOS •</p>
+                <h2 class="section-title">Cada momento contigo vale oro</h2>
+                <p class="section-subtitle">Pequeños pedacitos de este primer año juntos</p>
+            </div>
+
+            <div class="polaroid-grid">
+                <article class="polaroid-card tilt-left">
+                    <div class="photo-frame">
+                        <img src="img/c7ebf466-24ae-41c4-acc3-a506f5b60704.png" alt="Recuerdo en la playa" loading="lazy">
+                    </div>
+                    <p class="polaroid-caption">
+                        Mi foto favorita de los dos. Esa sonrisa tuya frente al mar me desarma siempre.
+                    </p>
+                </article>
+
+                <article class="polaroid-card tilt-right">
+                    <div class="photo-frame">
+                        <img src="img/f9a3093a-bff7-4565-85ac-365474643480.png" alt="Salida de noche" loading="lazy">
+                    </div>
+                    <p class="polaroid-caption">
+                        Contigo cualquier salida se vuelve mi plan favorito. Qué suerte tenerte a mi lado.
+                    </p>
+                </article>
+
+                <article class="polaroid-card tilt-left">
+                    <div class="photo-frame">
+                        <img src="img/2d07ea8e-1b8a-4379-81c0-59103302c74d.png" alt="Paseo en el mar" loading="lazy">
+                    </div>
+                    <p class="polaroid-caption">
+                        Me encanta hacer mil planes contigo, hasta los más random se vuelven inolvidables.
+                    </p>
+                </article>
+
+                <article class="polaroid-card tilt-right">
+                    <div class="photo-frame">
+                        <img src="img/ce2c5d79-337c-4155-83a6-cf1d129353c6.png" alt="Selfie de noche" loading="lazy">
+                    </div>
+                    <p class="polaroid-caption">
+                        Nuestras fotos de noche siempre tienen algo especial… aunque te tapes la cara, igual te ves hermosa.
+                    </p>
+                </article>
+
+                <article class="polaroid-card tilt-left">
+                    <div class="photo-frame">
+                        <img src="img/WhatsApp Image 2026-12-06 at 19.58.09.jpeg" alt="En el tubular en las dunas" loading="lazy">
+                    </div>
+                    <p class="polaroid-caption">
+                        Subirnos ahí contigo y olvidarnos de todo. Qué buen viaje nos mandamos, quiero mil más así.
+                    </p>
+                </article>
+
+                <article class="polaroid-card tilt-right">
+                    <div class="photo-frame">
+                        <img src="img/WhatsApp Image 2026-12-06 at 19.58.18.jpeg" alt="En Huacachina" loading="lazy">
+                    </div>
+                    <p class="polaroid-caption">
+                        El paisaje estaba increíble, pero te juro que lo mejor de ese día fue tenerte abrazada ahí.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- ===================================================
+             3. SECCIÓN DE VIDEOS (TUS 6 VIDEOS + DESCRIPCIONES)
+             =================================================== -->
+        <section id="videos" class="section-block">
+            <div class="section-header">
+                <p class="eyebrow">• UN MOMENTO PARA TI •</p>
+                <h2 class="section-title">Nuestras risas y aventuras</h2>
+                <p class="section-subtitle">Dale play a cada recuerdo (la música se pausa sola mientras ves los videos)</p>
+            </div>
+
+            <div class="videos-grid">
+                <article class="video-card">
+                    <div class="video-frame">
+                        <video controls playsinline preload="metadata">
+                            <source src="img/WhatsApp Video 2026-12-06 at 19.54.39.mp4" type="video/mp4">
+                            Tu navegador no soporta este video.
+                        </video>
+                    </div>
+                    <p class="video-caption">
+                        Para que nunca te olvides de que siempre voy a estar ahí para cargarte, reírme contigo y hacer tonterías juntos.
+                    </p>
+                </article>
+
+                <article class="video-card">
+                    <div class="video-frame">
+                        <video controls playsinline preload="metadata">
+                            <source src="img/WhatsApp Video 2026-12-06 at 19.56.44.mp4" type="video/mp4">
+                            Tu navegador no soporta este video.
+                        </video>
+                    </div>
+                    <p class="video-caption">
+                        Una aventura junto a ti es más divertida si tú estás conmigo. ❤️
+                    </p>
+                </article>
+
+                <article class="video-card">
+                    <div class="video-frame">
+                        <video controls playsinline preload="metadata">
+                            <source src="img/WhatsApp Video 2026-12-06 at 19.43.57.mp4" type="video/mp4">
+                            Tu navegador no soporta este video.
+                        </video>
+                    </div>
+                    <p class="video-caption">
+                        Me mata cómo hasta con cualquier filtro bobo nos la pasamos bien. Amo tus ojitos.
+                    </p>
+                </article>
+
+                <article class="video-card">
+                    <div class="video-frame">
+                        <video controls playsinline preload="metadata">
+                            <source src="img/WhatsApp Video 2026-12-06 at 19.45.08.mp4" type="video/mp4">
+                            Tu navegador no soporta este video.
+                        </video>
+                    </div>
+                    <p class="video-caption">
+                        Literal somos nosotros: cero seriedad, puras risas y siendo felices a nuestra manera.
+                    </p>
+                </article>
+
+                <article class="video-card">
+                    <div class="video-frame">
+                        <video controls playsinline preload="metadata">
+                            <source src="img/WhatsApp Video 2026-12-06 at 20.01.29.mp4" type="video/mp4">
+                            Tu navegador no soporta este video.
+                        </video>
+                    </div>
+                    <p class="video-caption">
+                        Amo que podamos ser así de ridículos juntos y morirnos de risa haciendo cualquier tontería. Nunca cambies.
+                    </p>
+                </article>
+
+                <article class="video-card">
+                    <div class="video-frame">
+                        <video controls playsinline preload="metadata">
+                            <source src="img/WhatsApp Video 2026-12-06 at 20.05.04.mp4" type="video/mp4">
+                            Tu navegador no soporta este video.
+                        </video>
+                    </div>
+                    <p class="video-caption">
+                        Hasta en blanco y negro y con filtro de perrito sigues siendo la más bonita del mundo. Te amo demasiado.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- ===================================================
+             4. MENSAJE FINAL DE ANIVERSARIO
+             =================================================== -->
+        <section class="wishes-section">
+            <div class="wishes-card">
+                <p class="eyebrow">• SIEMPRE CONTIGO •</p>
+                <h2 class="wishes-title">Por muchos años más, Maciel</h2>
+                <p class="wishes-text">
+                    Gracias por hacerme tan feliz este primer año. Si lo que ya vivimos fue increíble,
+                    no me imagino todo lo bonito que todavía nos falta por vivir juntos.
+                    Te elijo hoy y siempre. ❤️
+                </p>
+               <a href="./e.html" class="secondary-btn">🔄 Volver al inicio</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Tu canción MP3 -->
+    <audio id="bg-music" src="Adolescent's Orquesta - Virgen (Letra Oficial) - Adolescent's Orquesta.mp3" loop preload="auto" playsinline></audio>
+
+    <!-- Botón flotante de música -->
+    <button id="music-toggle" class="music-pill" aria-label="Reproducir o pausar música">
+        <span id="music-icon" class="music-icon">▶</span>
+        <span class="equalizer" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+        </span>
+        <span id="music-label" class="music-label">Música</span>
+    </button>
+
+    <script src="sorpresa.js"></script>
+</body>
+</html>
